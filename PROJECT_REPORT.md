@@ -14,29 +14,31 @@ Computer users experience power, performance, display, network and audio problem
 - Provide ranked causes and practical recommendations.
 
 ## 4. Scope
-The prototype covers five categories: Power, Performance, Display, Network and Audio. It is an educational decision-support tool and does not replace professional hardware diagnosis.
+The system covers nine categories: Power, Performance, Display, Network, Audio, Storage, Peripherals, Software and Security (67 symptoms, 55 rules). It is an educational decision-support tool and does not replace professional hardware diagnosis.
 
 ## 5. AI Methodology
 The project uses a rule-based expert-system approach. The knowledge base stores symptoms, rule weights, causes and solutions. The inference engine compares selected symptoms with rules, calculates a normalized match score, ranks results and explains which symptoms matched.
 
 ## 6. Modules
-- `app.py`: Streamlit user interface and session history.
-- `knowledge_base.py`: symptom definitions and expert-defined rules.
-- `inference_engine.py`: rule matching, scoring, validation and ranking.
-- `tests/test_inference_engine.py`: automated tests.
+- `app.py`: Streamlit wizard, knowledge-base browser, history, analytics and in-app quality page.
+- `cli.py`: command-line interface.
+- `knowledge_base.py`: symptom definitions, safety red flags and expert-defined rules.
+- `inference_engine.py`: rule matching, scoring, ranking, urgency triage, adaptive follow-up questions and free-text symptom matching.
+- `storage.py`: SQLite history and feedback. `report.py`: TXT/HTML/JSON/CSV export. `qa.py`: validation and regression helpers.
+- `tests/`: unit, scenario-regression, storage, report, CLI and GUI tests.
 
 ## 7. Inputs and Outputs
 Inputs: problem category, device type, selected symptoms and optional additional details.
 Outputs: ranked possible causes, match score, matched symptoms, priority and recommended actions.
 
 ## 8. Testing
-Unit tests check rule matching, category separation, empty input, unknown categories and invalid symptoms. The app should also be manually tested using the demo scenarios in README.md.
+Testing is layered: (1) knowledge-base integrity checks (unique IDs, valid references, weights, safety wording); (2) engine unit tests covering score bounds, monotonicity, full-match = 100%, denial and exclusion effects, validation errors, device filtering, urgency and follow-up logic; (3) 49 data-driven regression scenarios plus a reachability test proving no rule is shadowed; (4) storage, report and CLI tests; (5) headless GUI tests with Streamlit AppTest. `python run_tests.py` runs everything. Mutation checks (deliberately breaking scoring, sorting, rule data and device filtering) were used to confirm that the suite detects regressions.
 
 ## 9. Limitations
 The knowledge base covers common simplified scenarios. The score is a rule-match indicator, not a measured probability. Some faults require physical inspection and cannot be diagnosed reliably from symptoms alone.
 
 ## 10. Future Enhancements
-Add more verified rules, a feedback form, local database storage, Urdu/English language support and more detailed diagnostic interviews.
+Expert review and calibration of rule weights using real feedback data, Urdu/English language support, image or log-file input, and a Bayesian or certainty-factor scoring model for comparison with the current weighted-rule approach.
 
 ## 11. Conclusion
 TechCare demonstrates how an expert system represents domain knowledge and uses an inference engine to provide explainable troubleshooting suggestions through a practical Python interface.
