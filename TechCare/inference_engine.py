@@ -78,6 +78,7 @@ def score_rule(rule: dict, selected: set, absent: set) -> dict | None:
         "solutions": list(rule["solutions"]), "priority": rule["priority"],
         "severity": rule.get("severity", 1), "difficulty": rule.get("difficulty", "Easy"),
         "minutes": rule.get("minutes", 10), "warning": rule.get("warning"),
+        **{key: rule[key] for key in ['likelihood', 'os', 'tools_needed', 'prerequisites', 'estimated_cost', 'data_loss_risk', 'when_to_call_technician', 'prevention_tips', 'verification_step', 'related_rules', 'sources'] if key in rule},
         "breakdown": breakdown, "_matched_w": matched_w,
     }
 
@@ -88,12 +89,15 @@ def _rank_key(r: dict) -> tuple:
 
 def diagnose_all(selected_symptoms: Iterable[str], absent_symptoms: Iterable[str] = (),
                  device: str | None = None, category: str | None = None,
-                 min_score: int = 1, limit: int | None = None) -> list[dict]:
+                 min_score: int = 1, limit: int | None = None, os: str | None = None) -> list[dict]:
     """Diagnose across every category (or one category) and return ranked results."""
     selected, absent = _validate(category, selected_symptoms, absent_symptoms)
     results = []
     for rule in RULES:
         if category and rule["category"] != category:
+            continue
+        platform = "Windows" if os and os.startswith("Windows") else os
+        if platform and platform not in ("Other / not sure", "Any") and "Any" not in rule.get("os", ["Any"]) and platform not in rule["os"]:
             continue
         devs = rule.get("devices")
         if devs and device and device != "Not sure" and device not in devs:

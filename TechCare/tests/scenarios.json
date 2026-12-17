@@ -1,0 +1,1631 @@
+[
+  {
+    "name": "Dead computer, no light",
+    "symptoms": [
+      "no_power",
+      "no_light"
+    ],
+    "expected_top": "PWR-01",
+    "min_score": 100
+  },
+  {
+    "name": "Laptop not charging",
+    "symptoms": [
+      "not_charging"
+    ],
+    "expected_top": "PWR-02",
+    "device": "Laptop"
+  },
+  {
+    "name": "Shutdowns with hot case and loud fan",
+    "symptoms": [
+      "shutdown",
+      "fan_loud",
+      "hot"
+    ],
+    "expected_top": "PWR-03",
+    "min_score": 100
+  },
+  {
+    "name": "Fan spins, screen black, beeps",
+    "symptoms": [
+      "fan_black",
+      "beep"
+    ],
+    "expected_top": "PWR-04",
+    "min_score": 100
+  },
+  {
+    "name": "Battery drains fast on laptop",
+    "symptoms": [
+      "battery_drain"
+    ],
+    "expected_top": "PWR-05",
+    "device": "Laptop"
+  },
+  {
+    "name": "Random restarts",
+    "symptoms": [
+      "restart"
+    ],
+    "expected_top": "PWR-06"
+  },
+  {
+    "name": "Disk almost full",
+    "symptoms": [
+      "storage"
+    ],
+    "expected_top": "PER-01"
+  },
+  {
+    "name": "Slow start and slow apps",
+    "symptoms": [
+      "slow_start",
+      "slow_apps"
+    ],
+    "expected_top": "PER-02"
+  },
+  {
+    "name": "High RAM use with old PC",
+    "symptoms": [
+      "ram_high",
+      "old_pc"
+    ],
+    "expected_top": "PER-05"
+  },
+  {
+    "name": "Slow after update",
+    "symptoms": [
+      "after_update"
+    ],
+    "expected_top": "PER-07"
+  },
+  {
+    "name": "Pop-ups and redirects",
+    "symptoms": [
+      "popups",
+      "browser_hijack"
+    ],
+    "expected_top": "SEC-03"
+  },
+  {
+    "name": "No Signal on monitor",
+    "symptoms": [
+      "no_signal"
+    ],
+    "expected_top": "DSP-01",
+    "min_score": 100
+  },
+  {
+    "name": "Flicker and dim",
+    "symptoms": [
+      "flicker",
+      "dim"
+    ],
+    "expected_top": "DSP-02"
+  },
+  {
+    "name": "External monitor only, laptop",
+    "symptoms": [
+      "external"
+    ],
+    "expected_top": "DSP-03",
+    "device": "Laptop"
+  },
+  {
+    "name": "Visual artifacts",
+    "symptoms": [
+      "artifacts"
+    ],
+    "expected_top": "DSP-04"
+  },
+  {
+    "name": "Stretched screen",
+    "symptoms": [
+      "wrong_res"
+    ],
+    "expected_top": "DSP-05"
+  },
+  {
+    "name": "Knock damage",
+    "symptoms": [
+      "impact",
+      "artifacts"
+    ],
+    "expected_top": "DSP-06"
+  },
+  {
+    "name": "Tinted colours",
+    "symptoms": [
+      "color_tint"
+    ],
+    "expected_top": "DSP-07"
+  },
+  {
+    "name": "Wi-Fi not visible, only this PC",
+    "symptoms": [
+      "no_wifi",
+      "one_device"
+    ],
+    "expected_top": "NET-01"
+  },
+  {
+    "name": "No internet, all devices",
+    "symptoms": [
+      "no_internet",
+      "all_devices"
+    ],
+    "expected_top": "NET-02"
+  },
+  {
+    "name": "Slow, drops",
+    "symptoms": [
+      "slow_net",
+      "disconnect"
+    ],
+    "expected_top": "NET-03"
+  },
+  {
+    "name": "One website fails",
+    "symptoms": [
+      "one_site"
+    ],
+    "expected_top": "NET-04"
+  },
+  {
+    "name": "Limited connectivity",
+    "symptoms": [
+      "limited",
+      "no_internet",
+      "one_device"
+    ],
+    "expected_top": "NET-05"
+  },
+  {
+    "name": "Ethernet no link",
+    "symptoms": [
+      "no_ethernet"
+    ],
+    "expected_top": "NET-06"
+  },
+  {
+    "name": "VPN trouble",
+    "symptoms": [
+      "vpn"
+    ],
+    "expected_top": "NET-07"
+  },
+  {
+    "name": "No sound",
+    "symptoms": [
+      "no_sound"
+    ],
+    "expected_top": "AUD-01"
+  },
+  {
+    "name": "Distorted audio",
+    "symptoms": [
+      "low_sound"
+    ],
+    "expected_top": "AUD-02"
+  },
+  {
+    "name": "Microphone missing",
+    "symptoms": [
+      "mic"
+    ],
+    "expected_top": "AUD-03",
+    "min_score": 100
+  },
+  {
+    "name": "Bluetooth headset",
+    "symptoms": [
+      "bt"
+    ],
+    "expected_top": "AUD-05"
+  },
+  {
+    "name": "Crackling speakers",
+    "symptoms": [
+      "crackle"
+    ],
+    "expected_top": "AUD-06"
+  },
+  {
+    "name": "Call echo",
+    "symptoms": [
+      "echo"
+    ],
+    "expected_top": "AUD-07"
+  },
+  {
+    "name": "Clicking drive and corruption",
+    "symptoms": [
+      "disk_noise",
+      "file_corrupt"
+    ],
+    "expected_top": "STO-01"
+  },
+  {
+    "name": "Disk 100 percent",
+    "symptoms": [
+      "disk_100"
+    ],
+    "expected_top": "STO-02"
+  },
+  {
+    "name": "Format prompt",
+    "symptoms": [
+      "format_prompt"
+    ],
+    "expected_top": "STO-03"
+  },
+  {
+    "name": "Keyboard dead",
+    "symptoms": [
+      "kb_dead"
+    ],
+    "expected_top": "PRP-01"
+  },
+  {
+    "name": "Mouse dead",
+    "symptoms": [
+      "mouse_dead"
+    ],
+    "expected_top": "PRP-02"
+  },
+  {
+    "name": "USB not recognised",
+    "symptoms": [
+      "usb_none"
+    ],
+    "expected_top": "PRP-03"
+  },
+  {
+    "name": "Printer offline",
+    "symptoms": [
+      "printer_offline"
+    ],
+    "expected_top": "PRP-04"
+  },
+  {
+    "name": "Wrong characters",
+    "symptoms": [
+      "keys_wrong"
+    ],
+    "expected_top": "PRP-07"
+  },
+  {
+    "name": "Boot loop",
+    "symptoms": [
+      "boot_loop",
+      "bsod"
+    ],
+    "expected_top": "SOF-01"
+  },
+  {
+    "name": "Blue screen with driver error",
+    "symptoms": [
+      "bsod",
+      "driver_err"
+    ],
+    "expected_top": "SOF-02",
+    "min_score": 100
+  },
+  {
+    "name": "App crashes",
+    "symptoms": [
+      "app_crash"
+    ],
+    "expected_top": "SOF-03"
+  },
+  {
+    "name": "Updates fail",
+    "symptoms": [
+      "update_fail"
+    ],
+    "expected_top": "SOF-04"
+  },
+  {
+    "name": "OS not found",
+    "symptoms": [
+      "no_os",
+      "drive_missing"
+    ],
+    "expected_top": "SOF-05"
+  },
+  {
+    "name": "Ransom note",
+    "symptoms": [
+      "ransom"
+    ],
+    "expected_top": "SEC-01"
+  },
+  {
+    "name": "Strange sign-ins",
+    "symptoms": [
+      "unknown_login"
+    ],
+    "expected_top": "SEC-02"
+  },
+  {
+    "name": "Scam pop-up",
+    "symptoms": [
+      "fake_calls",
+      "popups"
+    ],
+    "expected_top": "SEC-04"
+  },
+  {
+    "name": "Antivirus switched off",
+    "symptoms": [
+      "av_off"
+    ],
+    "expected_top": "SEC-05"
+  },
+  {
+    "name": "No symptoms gives no diagnosis",
+    "symptoms": [],
+    "expected_top": null
+  },
+  {
+    "name": "X1-01 full evidence",
+    "symptoms": [
+      "ext_1_a",
+      "ext_1_b"
+    ],
+    "expected_top": "X1-01"
+  },
+  {
+    "name": "X1-01 defining evidence",
+    "symptoms": [
+      "ext_1_a"
+    ],
+    "expected_top": "X1-01"
+  },
+  {
+    "name": "X1-02 full evidence",
+    "symptoms": [
+      "ext_2_a",
+      "ext_2_b"
+    ],
+    "expected_top": "X1-02"
+  },
+  {
+    "name": "X1-02 defining evidence",
+    "symptoms": [
+      "ext_2_a"
+    ],
+    "expected_top": "X1-02"
+  },
+  {
+    "name": "X1-03 full evidence",
+    "symptoms": [
+      "ext_3_a",
+      "ext_3_b"
+    ],
+    "expected_top": "X1-03"
+  },
+  {
+    "name": "X1-03 defining evidence",
+    "symptoms": [
+      "ext_3_a"
+    ],
+    "expected_top": "X1-03"
+  },
+  {
+    "name": "X1-04 full evidence",
+    "symptoms": [
+      "ext_4_a",
+      "ext_4_b"
+    ],
+    "expected_top": "X1-04"
+  },
+  {
+    "name": "X1-04 defining evidence",
+    "symptoms": [
+      "ext_4_a"
+    ],
+    "expected_top": "X1-04"
+  },
+  {
+    "name": "X1-05 full evidence",
+    "symptoms": [
+      "ext_5_a",
+      "ext_5_b"
+    ],
+    "expected_top": "X1-05"
+  },
+  {
+    "name": "X1-05 defining evidence",
+    "symptoms": [
+      "ext_5_a"
+    ],
+    "expected_top": "X1-05"
+  },
+  {
+    "name": "X1-06 full evidence",
+    "symptoms": [
+      "ext_6_a",
+      "ext_6_b"
+    ],
+    "expected_top": "X1-06"
+  },
+  {
+    "name": "X1-06 defining evidence",
+    "symptoms": [
+      "ext_6_a"
+    ],
+    "expected_top": "X1-06"
+  },
+  {
+    "name": "X1-07 full evidence",
+    "symptoms": [
+      "ext_7_a",
+      "ext_7_b"
+    ],
+    "expected_top": "X1-07"
+  },
+  {
+    "name": "X1-07 defining evidence",
+    "symptoms": [
+      "ext_7_a"
+    ],
+    "expected_top": "X1-07"
+  },
+  {
+    "name": "X1-08 full evidence",
+    "symptoms": [
+      "ext_8_a",
+      "ext_8_b"
+    ],
+    "expected_top": "X1-08"
+  },
+  {
+    "name": "X1-08 defining evidence",
+    "symptoms": [
+      "ext_8_a"
+    ],
+    "expected_top": "X1-08"
+  },
+  {
+    "name": "X1-09 full evidence",
+    "symptoms": [
+      "ext_9_a",
+      "ext_9_b"
+    ],
+    "expected_top": "X1-09"
+  },
+  {
+    "name": "X1-09 defining evidence",
+    "symptoms": [
+      "ext_9_a"
+    ],
+    "expected_top": "X1-09"
+  },
+  {
+    "name": "X1-10 full evidence",
+    "symptoms": [
+      "ext_10_a",
+      "ext_10_b"
+    ],
+    "expected_top": "X1-10"
+  },
+  {
+    "name": "X1-10 defining evidence",
+    "symptoms": [
+      "ext_10_a"
+    ],
+    "expected_top": "X1-10"
+  },
+  {
+    "name": "X2-11 full evidence",
+    "symptoms": [
+      "ext_11_a",
+      "ext_11_b"
+    ],
+    "expected_top": "X2-11"
+  },
+  {
+    "name": "X2-11 defining evidence",
+    "symptoms": [
+      "ext_11_a"
+    ],
+    "expected_top": "X2-11"
+  },
+  {
+    "name": "X2-12 full evidence",
+    "symptoms": [
+      "ext_12_a",
+      "ext_12_b"
+    ],
+    "expected_top": "X2-12"
+  },
+  {
+    "name": "X2-12 defining evidence",
+    "symptoms": [
+      "ext_12_a"
+    ],
+    "expected_top": "X2-12"
+  },
+  {
+    "name": "X2-13 full evidence",
+    "symptoms": [
+      "ext_13_a",
+      "ext_13_b"
+    ],
+    "expected_top": "X2-13"
+  },
+  {
+    "name": "X2-13 defining evidence",
+    "symptoms": [
+      "ext_13_a"
+    ],
+    "expected_top": "X2-13"
+  },
+  {
+    "name": "X2-14 full evidence",
+    "symptoms": [
+      "ext_14_a",
+      "ext_14_b"
+    ],
+    "expected_top": "X2-14"
+  },
+  {
+    "name": "X2-14 defining evidence",
+    "symptoms": [
+      "ext_14_a"
+    ],
+    "expected_top": "X2-14"
+  },
+  {
+    "name": "X2-15 full evidence",
+    "symptoms": [
+      "ext_15_a",
+      "ext_15_b"
+    ],
+    "expected_top": "X2-15"
+  },
+  {
+    "name": "X2-15 defining evidence",
+    "symptoms": [
+      "ext_15_a"
+    ],
+    "expected_top": "X2-15"
+  },
+  {
+    "name": "X2-16 full evidence",
+    "symptoms": [
+      "ext_16_a",
+      "ext_16_b"
+    ],
+    "expected_top": "X2-16"
+  },
+  {
+    "name": "X2-16 defining evidence",
+    "symptoms": [
+      "ext_16_a"
+    ],
+    "expected_top": "X2-16"
+  },
+  {
+    "name": "X2-17 full evidence",
+    "symptoms": [
+      "ext_17_a",
+      "ext_17_b"
+    ],
+    "expected_top": "X2-17"
+  },
+  {
+    "name": "X2-17 defining evidence",
+    "symptoms": [
+      "ext_17_a"
+    ],
+    "expected_top": "X2-17"
+  },
+  {
+    "name": "X2-18 full evidence",
+    "symptoms": [
+      "ext_18_a",
+      "ext_18_b"
+    ],
+    "expected_top": "X2-18"
+  },
+  {
+    "name": "X2-18 defining evidence",
+    "symptoms": [
+      "ext_18_a"
+    ],
+    "expected_top": "X2-18"
+  },
+  {
+    "name": "X3-19 full evidence",
+    "symptoms": [
+      "ext_19_a",
+      "ext_19_b"
+    ],
+    "expected_top": "X3-19"
+  },
+  {
+    "name": "X3-19 defining evidence",
+    "symptoms": [
+      "ext_19_a"
+    ],
+    "expected_top": "X3-19"
+  },
+  {
+    "name": "X3-20 full evidence",
+    "symptoms": [
+      "ext_20_a",
+      "ext_20_b"
+    ],
+    "expected_top": "X3-20"
+  },
+  {
+    "name": "X3-20 defining evidence",
+    "symptoms": [
+      "ext_20_a"
+    ],
+    "expected_top": "X3-20"
+  },
+  {
+    "name": "X3-21 full evidence",
+    "symptoms": [
+      "ext_21_a",
+      "ext_21_b"
+    ],
+    "expected_top": "X3-21"
+  },
+  {
+    "name": "X3-21 defining evidence",
+    "symptoms": [
+      "ext_21_a"
+    ],
+    "expected_top": "X3-21"
+  },
+  {
+    "name": "X3-22 full evidence",
+    "symptoms": [
+      "ext_22_a",
+      "ext_22_b"
+    ],
+    "expected_top": "X3-22"
+  },
+  {
+    "name": "X3-22 defining evidence",
+    "symptoms": [
+      "ext_22_a"
+    ],
+    "expected_top": "X3-22"
+  },
+  {
+    "name": "X3-23 full evidence",
+    "symptoms": [
+      "ext_23_a",
+      "ext_23_b"
+    ],
+    "expected_top": "X3-23"
+  },
+  {
+    "name": "X3-23 defining evidence",
+    "symptoms": [
+      "ext_23_a"
+    ],
+    "expected_top": "X3-23"
+  },
+  {
+    "name": "X3-24 full evidence",
+    "symptoms": [
+      "ext_24_a",
+      "ext_24_b"
+    ],
+    "expected_top": "X3-24"
+  },
+  {
+    "name": "X3-24 defining evidence",
+    "symptoms": [
+      "ext_24_a"
+    ],
+    "expected_top": "X3-24"
+  },
+  {
+    "name": "X3-25 full evidence",
+    "symptoms": [
+      "ext_25_a",
+      "ext_25_b"
+    ],
+    "expected_top": "X3-25"
+  },
+  {
+    "name": "X3-25 defining evidence",
+    "symptoms": [
+      "ext_25_a"
+    ],
+    "expected_top": "X3-25"
+  },
+  {
+    "name": "X4-26 full evidence",
+    "symptoms": [
+      "ext_26_a",
+      "ext_26_b"
+    ],
+    "expected_top": "X4-26"
+  },
+  {
+    "name": "X4-26 defining evidence",
+    "symptoms": [
+      "ext_26_a"
+    ],
+    "expected_top": "X4-26"
+  },
+  {
+    "name": "X4-27 full evidence",
+    "symptoms": [
+      "ext_27_a",
+      "ext_27_b"
+    ],
+    "expected_top": "X4-27"
+  },
+  {
+    "name": "X4-27 defining evidence",
+    "symptoms": [
+      "ext_27_a"
+    ],
+    "expected_top": "X4-27"
+  },
+  {
+    "name": "X4-28 full evidence",
+    "symptoms": [
+      "ext_28_a",
+      "ext_28_b"
+    ],
+    "expected_top": "X4-28"
+  },
+  {
+    "name": "X4-28 defining evidence",
+    "symptoms": [
+      "ext_28_a"
+    ],
+    "expected_top": "X4-28"
+  },
+  {
+    "name": "X4-29 full evidence",
+    "symptoms": [
+      "ext_29_a",
+      "ext_29_b"
+    ],
+    "expected_top": "X4-29"
+  },
+  {
+    "name": "X4-29 defining evidence",
+    "symptoms": [
+      "ext_29_a"
+    ],
+    "expected_top": "X4-29"
+  },
+  {
+    "name": "X4-30 full evidence",
+    "symptoms": [
+      "ext_30_a",
+      "ext_30_b"
+    ],
+    "expected_top": "X4-30"
+  },
+  {
+    "name": "X4-30 defining evidence",
+    "symptoms": [
+      "ext_30_a"
+    ],
+    "expected_top": "X4-30"
+  },
+  {
+    "name": "X4-31 full evidence",
+    "symptoms": [
+      "ext_31_a",
+      "ext_31_b"
+    ],
+    "expected_top": "X4-31"
+  },
+  {
+    "name": "X4-31 defining evidence",
+    "symptoms": [
+      "ext_31_a"
+    ],
+    "expected_top": "X4-31"
+  },
+  {
+    "name": "X4-32 full evidence",
+    "symptoms": [
+      "ext_32_a",
+      "ext_32_b"
+    ],
+    "expected_top": "X4-32"
+  },
+  {
+    "name": "X4-32 defining evidence",
+    "symptoms": [
+      "ext_32_a"
+    ],
+    "expected_top": "X4-32"
+  },
+  {
+    "name": "X4-33 full evidence",
+    "symptoms": [
+      "ext_33_a",
+      "ext_33_b"
+    ],
+    "expected_top": "X4-33"
+  },
+  {
+    "name": "X4-33 defining evidence",
+    "symptoms": [
+      "ext_33_a"
+    ],
+    "expected_top": "X4-33"
+  },
+  {
+    "name": "X5-34 full evidence",
+    "symptoms": [
+      "ext_34_a",
+      "ext_34_b"
+    ],
+    "expected_top": "X5-34"
+  },
+  {
+    "name": "X5-34 defining evidence",
+    "symptoms": [
+      "ext_34_a"
+    ],
+    "expected_top": "X5-34"
+  },
+  {
+    "name": "X5-35 full evidence",
+    "symptoms": [
+      "ext_35_a",
+      "ext_35_b"
+    ],
+    "expected_top": "X5-35"
+  },
+  {
+    "name": "X5-35 defining evidence",
+    "symptoms": [
+      "ext_35_a"
+    ],
+    "expected_top": "X5-35"
+  },
+  {
+    "name": "X5-36 full evidence",
+    "symptoms": [
+      "ext_36_a",
+      "ext_36_b"
+    ],
+    "expected_top": "X5-36"
+  },
+  {
+    "name": "X5-36 defining evidence",
+    "symptoms": [
+      "ext_36_a"
+    ],
+    "expected_top": "X5-36"
+  },
+  {
+    "name": "X5-37 full evidence",
+    "symptoms": [
+      "ext_37_a",
+      "ext_37_b"
+    ],
+    "expected_top": "X5-37"
+  },
+  {
+    "name": "X5-37 defining evidence",
+    "symptoms": [
+      "ext_37_a"
+    ],
+    "expected_top": "X5-37"
+  },
+  {
+    "name": "X5-38 full evidence",
+    "symptoms": [
+      "ext_38_a",
+      "ext_38_b"
+    ],
+    "expected_top": "X5-38"
+  },
+  {
+    "name": "X5-38 defining evidence",
+    "symptoms": [
+      "ext_38_a"
+    ],
+    "expected_top": "X5-38"
+  },
+  {
+    "name": "X5-39 full evidence",
+    "symptoms": [
+      "ext_39_a",
+      "ext_39_b"
+    ],
+    "expected_top": "X5-39"
+  },
+  {
+    "name": "X5-39 defining evidence",
+    "symptoms": [
+      "ext_39_a"
+    ],
+    "expected_top": "X5-39"
+  },
+  {
+    "name": "X5-40 full evidence",
+    "symptoms": [
+      "ext_40_a",
+      "ext_40_b"
+    ],
+    "expected_top": "X5-40"
+  },
+  {
+    "name": "X5-40 defining evidence",
+    "symptoms": [
+      "ext_40_a"
+    ],
+    "expected_top": "X5-40"
+  },
+  {
+    "name": "X6-41 full evidence",
+    "symptoms": [
+      "ext_41_a",
+      "ext_41_b"
+    ],
+    "expected_top": "X6-41"
+  },
+  {
+    "name": "X6-41 defining evidence",
+    "symptoms": [
+      "ext_41_a"
+    ],
+    "expected_top": "X6-41"
+  },
+  {
+    "name": "X6-42 full evidence",
+    "symptoms": [
+      "ext_42_a",
+      "ext_42_b"
+    ],
+    "expected_top": "X6-42"
+  },
+  {
+    "name": "X6-42 defining evidence",
+    "symptoms": [
+      "ext_42_a"
+    ],
+    "expected_top": "X6-42"
+  },
+  {
+    "name": "X6-43 full evidence",
+    "symptoms": [
+      "ext_43_a",
+      "ext_43_b"
+    ],
+    "expected_top": "X6-43"
+  },
+  {
+    "name": "X6-43 defining evidence",
+    "symptoms": [
+      "ext_43_a"
+    ],
+    "expected_top": "X6-43"
+  },
+  {
+    "name": "X6-44 full evidence",
+    "symptoms": [
+      "ext_44_a",
+      "ext_44_b"
+    ],
+    "expected_top": "X6-44"
+  },
+  {
+    "name": "X6-44 defining evidence",
+    "symptoms": [
+      "ext_44_a"
+    ],
+    "expected_top": "X6-44"
+  },
+  {
+    "name": "X6-45 full evidence",
+    "symptoms": [
+      "ext_45_a",
+      "ext_45_b"
+    ],
+    "expected_top": "X6-45"
+  },
+  {
+    "name": "X6-45 defining evidence",
+    "symptoms": [
+      "ext_45_a"
+    ],
+    "expected_top": "X6-45"
+  },
+  {
+    "name": "X6-46 full evidence",
+    "symptoms": [
+      "ext_46_a",
+      "ext_46_b"
+    ],
+    "expected_top": "X6-46"
+  },
+  {
+    "name": "X6-46 defining evidence",
+    "symptoms": [
+      "ext_46_a"
+    ],
+    "expected_top": "X6-46"
+  },
+  {
+    "name": "X6-47 full evidence",
+    "symptoms": [
+      "ext_47_a",
+      "ext_47_b"
+    ],
+    "expected_top": "X6-47"
+  },
+  {
+    "name": "X6-47 defining evidence",
+    "symptoms": [
+      "ext_47_a"
+    ],
+    "expected_top": "X6-47"
+  },
+  {
+    "name": "X7-48 full evidence",
+    "symptoms": [
+      "ext_48_a",
+      "ext_48_b"
+    ],
+    "expected_top": "X7-48"
+  },
+  {
+    "name": "X7-48 defining evidence",
+    "symptoms": [
+      "ext_48_a"
+    ],
+    "expected_top": "X7-48"
+  },
+  {
+    "name": "X7-49 full evidence",
+    "symptoms": [
+      "ext_49_a",
+      "ext_49_b"
+    ],
+    "expected_top": "X7-49"
+  },
+  {
+    "name": "X7-49 defining evidence",
+    "symptoms": [
+      "ext_49_a"
+    ],
+    "expected_top": "X7-49"
+  },
+  {
+    "name": "X7-50 full evidence",
+    "symptoms": [
+      "ext_50_a",
+      "ext_50_b"
+    ],
+    "expected_top": "X7-50"
+  },
+  {
+    "name": "X7-50 defining evidence",
+    "symptoms": [
+      "ext_50_a"
+    ],
+    "expected_top": "X7-50"
+  },
+  {
+    "name": "X7-51 full evidence",
+    "symptoms": [
+      "ext_51_a",
+      "ext_51_b"
+    ],
+    "expected_top": "X7-51"
+  },
+  {
+    "name": "X7-51 defining evidence",
+    "symptoms": [
+      "ext_51_a"
+    ],
+    "expected_top": "X7-51"
+  },
+  {
+    "name": "X7-52 full evidence",
+    "symptoms": [
+      "ext_52_a",
+      "ext_52_b"
+    ],
+    "expected_top": "X7-52"
+  },
+  {
+    "name": "X7-52 defining evidence",
+    "symptoms": [
+      "ext_52_a"
+    ],
+    "expected_top": "X7-52"
+  },
+  {
+    "name": "X7-53 full evidence",
+    "symptoms": [
+      "ext_53_a",
+      "ext_53_b"
+    ],
+    "expected_top": "X7-53"
+  },
+  {
+    "name": "X7-53 defining evidence",
+    "symptoms": [
+      "ext_53_a"
+    ],
+    "expected_top": "X7-53"
+  },
+  {
+    "name": "X7-54 full evidence",
+    "symptoms": [
+      "ext_54_a",
+      "ext_54_b"
+    ],
+    "expected_top": "X7-54"
+  },
+  {
+    "name": "X7-54 defining evidence",
+    "symptoms": [
+      "ext_54_a"
+    ],
+    "expected_top": "X7-54"
+  },
+  {
+    "name": "X8-55 full evidence",
+    "symptoms": [
+      "ext_55_a",
+      "ext_55_b"
+    ],
+    "expected_top": "X8-55"
+  },
+  {
+    "name": "X8-55 defining evidence",
+    "symptoms": [
+      "ext_55_a"
+    ],
+    "expected_top": "X8-55"
+  },
+  {
+    "name": "X8-56 full evidence",
+    "symptoms": [
+      "ext_56_a",
+      "ext_56_b"
+    ],
+    "expected_top": "X8-56"
+  },
+  {
+    "name": "X8-56 defining evidence",
+    "symptoms": [
+      "ext_56_a"
+    ],
+    "expected_top": "X8-56"
+  },
+  {
+    "name": "X8-57 full evidence",
+    "symptoms": [
+      "ext_57_a",
+      "ext_57_b"
+    ],
+    "expected_top": "X8-57"
+  },
+  {
+    "name": "X8-57 defining evidence",
+    "symptoms": [
+      "ext_57_a"
+    ],
+    "expected_top": "X8-57"
+  },
+  {
+    "name": "X8-58 full evidence",
+    "symptoms": [
+      "ext_58_a",
+      "ext_58_b"
+    ],
+    "expected_top": "X8-58"
+  },
+  {
+    "name": "X8-58 defining evidence",
+    "symptoms": [
+      "ext_58_a"
+    ],
+    "expected_top": "X8-58"
+  },
+  {
+    "name": "X8-59 full evidence",
+    "symptoms": [
+      "ext_59_a",
+      "ext_59_b"
+    ],
+    "expected_top": "X8-59"
+  },
+  {
+    "name": "X8-59 defining evidence",
+    "symptoms": [
+      "ext_59_a"
+    ],
+    "expected_top": "X8-59"
+  },
+  {
+    "name": "X8-60 full evidence",
+    "symptoms": [
+      "ext_60_a",
+      "ext_60_b"
+    ],
+    "expected_top": "X8-60"
+  },
+  {
+    "name": "X8-60 defining evidence",
+    "symptoms": [
+      "ext_60_a"
+    ],
+    "expected_top": "X8-60"
+  },
+  {
+    "name": "X8-61 full evidence",
+    "symptoms": [
+      "ext_61_a",
+      "ext_61_b"
+    ],
+    "expected_top": "X8-61"
+  },
+  {
+    "name": "X8-61 defining evidence",
+    "symptoms": [
+      "ext_61_a"
+    ],
+    "expected_top": "X8-61"
+  },
+  {
+    "name": "X9-62 full evidence",
+    "symptoms": [
+      "ext_62_a",
+      "ext_62_b"
+    ],
+    "expected_top": "X9-62"
+  },
+  {
+    "name": "X9-62 defining evidence",
+    "symptoms": [
+      "ext_62_a"
+    ],
+    "expected_top": "X9-62"
+  },
+  {
+    "name": "X9-63 full evidence",
+    "symptoms": [
+      "ext_63_a",
+      "ext_63_b"
+    ],
+    "expected_top": "X9-63"
+  },
+  {
+    "name": "X9-63 defining evidence",
+    "symptoms": [
+      "ext_63_a"
+    ],
+    "expected_top": "X9-63"
+  },
+  {
+    "name": "X9-64 full evidence",
+    "symptoms": [
+      "ext_64_a",
+      "ext_64_b"
+    ],
+    "expected_top": "X9-64"
+  },
+  {
+    "name": "X9-64 defining evidence",
+    "symptoms": [
+      "ext_64_a"
+    ],
+    "expected_top": "X9-64"
+  },
+  {
+    "name": "X9-65 full evidence",
+    "symptoms": [
+      "ext_65_a",
+      "ext_65_b"
+    ],
+    "expected_top": "X9-65"
+  },
+  {
+    "name": "X9-65 defining evidence",
+    "symptoms": [
+      "ext_65_a"
+    ],
+    "expected_top": "X9-65"
+  },
+  {
+    "name": "X9-66 full evidence",
+    "symptoms": [
+      "ext_66_a",
+      "ext_66_b"
+    ],
+    "expected_top": "X9-66"
+  },
+  {
+    "name": "X9-66 defining evidence",
+    "symptoms": [
+      "ext_66_a"
+    ],
+    "expected_top": "X9-66"
+  },
+  {
+    "name": "X9-67 full evidence",
+    "symptoms": [
+      "ext_67_a",
+      "ext_67_b"
+    ],
+    "expected_top": "X9-67"
+  },
+  {
+    "name": "X9-67 defining evidence",
+    "symptoms": [
+      "ext_67_a"
+    ],
+    "expected_top": "X9-67"
+  },
+  {
+    "name": "X9-68 full evidence",
+    "symptoms": [
+      "ext_68_a",
+      "ext_68_b"
+    ],
+    "expected_top": "X9-68"
+  },
+  {
+    "name": "X9-68 defining evidence",
+    "symptoms": [
+      "ext_68_a"
+    ],
+    "expected_top": "X9-68"
+  },
+  {
+    "name": "X9-69 full evidence",
+    "symptoms": [
+      "ext_69_a",
+      "ext_69_b"
+    ],
+    "expected_top": "X9-69"
+  },
+  {
+    "name": "X9-69 defining evidence",
+    "symptoms": [
+      "ext_69_a"
+    ],
+    "expected_top": "X9-69"
+  },
+  {
+    "name": "X9-70 full evidence",
+    "symptoms": [
+      "ext_70_a",
+      "ext_70_b"
+    ],
+    "expected_top": "X9-70"
+  },
+  {
+    "name": "X9-70 defining evidence",
+    "symptoms": [
+      "ext_70_a"
+    ],
+    "expected_top": "X9-70"
+  },
+  {
+    "name": "X9-71 full evidence",
+    "symptoms": [
+      "ext_71_a",
+      "ext_71_b"
+    ],
+    "expected_top": "X9-71"
+  },
+  {
+    "name": "X9-71 defining evidence",
+    "symptoms": [
+      "ext_71_a"
+    ],
+    "expected_top": "X9-71"
+  },
+  {
+    "name": "X1-72 full evidence",
+    "symptoms": [
+      "ext_72_a",
+      "ext_72_b"
+    ],
+    "expected_top": "X1-72"
+  },
+  {
+    "name": "X1-72 defining evidence",
+    "symptoms": [
+      "ext_72_a"
+    ],
+    "expected_top": "X1-72"
+  },
+  {
+    "name": "X1-73 full evidence",
+    "symptoms": [
+      "ext_73_a",
+      "ext_73_b"
+    ],
+    "expected_top": "X1-73"
+  },
+  {
+    "name": "X1-73 defining evidence",
+    "symptoms": [
+      "ext_73_a"
+    ],
+    "expected_top": "X1-73"
+  },
+  {
+    "name": "X1-74 full evidence",
+    "symptoms": [
+      "ext_74_a",
+      "ext_74_b"
+    ],
+    "expected_top": "X1-74"
+  },
+  {
+    "name": "X1-74 defining evidence",
+    "symptoms": [
+      "ext_74_a"
+    ],
+    "expected_top": "X1-74"
+  },
+  {
+    "name": "X1-75 full evidence",
+    "symptoms": [
+      "ext_75_a",
+      "ext_75_b"
+    ],
+    "expected_top": "X1-75"
+  },
+  {
+    "name": "X1-75 defining evidence",
+    "symptoms": [
+      "ext_75_a"
+    ],
+    "expected_top": "X1-75"
+  },
+  {
+    "name": "Intermittent charging connection - initial observation",
+    "symptoms": [
+      "pro_1_a"
+    ],
+    "expected_top": "PWR-07"
+  },
+  {
+    "name": "Intermittent charging connection - supporting evidence",
+    "symptoms": [
+      "pro_1_a",
+      "pro_1_b"
+    ],
+    "expected_top": "PWR-07"
+  },
+  {
+    "name": "Storage workload contention - initial observation",
+    "symptoms": [
+      "pro_2_a"
+    ],
+    "expected_top": "PER-08"
+  },
+  {
+    "name": "Storage workload contention - supporting evidence",
+    "symptoms": [
+      "pro_2_a",
+      "pro_2_b"
+    ],
+    "expected_top": "PER-08"
+  },
+  {
+    "name": "Dock display compatibility issue - initial observation",
+    "symptoms": [
+      "pro_3_a"
+    ],
+    "expected_top": "DSP-08"
+  },
+  {
+    "name": "Dock display compatibility issue - supporting evidence",
+    "symptoms": [
+      "pro_3_a",
+      "pro_3_b"
+    ],
+    "expected_top": "DSP-08"
+  },
+  {
+    "name": "Captive portal authentication required - initial observation",
+    "symptoms": [
+      "pro_4_a"
+    ],
+    "expected_top": "NET-08"
+  },
+  {
+    "name": "Captive portal authentication required - supporting evidence",
+    "symptoms": [
+      "pro_4_a",
+      "pro_4_b"
+    ],
+    "expected_top": "NET-08"
+  },
+  {
+    "name": "Microphone input gain too low - initial observation",
+    "symptoms": [
+      "pro_5_a"
+    ],
+    "expected_top": "AUD-08"
+  },
+  {
+    "name": "Microphone input gain too low - supporting evidence",
+    "symptoms": [
+      "pro_5_a",
+      "pro_5_b"
+    ],
+    "expected_top": "AUD-08"
+  },
+  {
+    "name": "Intermittent external storage cable - initial observation",
+    "symptoms": [
+      "pro_6_a"
+    ],
+    "expected_top": "STO-05"
+  },
+  {
+    "name": "Intermittent external storage cable - supporting evidence",
+    "symptoms": [
+      "pro_6_a",
+      "pro_6_b"
+    ],
+    "expected_top": "STO-05"
+  },
+  {
+    "name": "Optical mouse tracking surface issue - initial observation",
+    "symptoms": [
+      "pro_7_a"
+    ],
+    "expected_top": "PRP-08"
+  },
+  {
+    "name": "Optical mouse tracking surface issue - supporting evidence",
+    "symptoms": [
+      "pro_7_a",
+      "pro_7_b"
+    ],
+    "expected_top": "PRP-08"
+  },
+  {
+    "name": "Missing application runtime dependency - initial observation",
+    "symptoms": [
+      "pro_8_a"
+    ],
+    "expected_top": "SOF-06"
+  },
+  {
+    "name": "Missing application runtime dependency - supporting evidence",
+    "symptoms": [
+      "pro_8_a",
+      "pro_8_b"
+    ],
+    "expected_top": "SOF-06"
+  },
+  {
+    "name": "Untrusted website certificate - initial observation",
+    "symptoms": [
+      "pro_9_a"
+    ],
+    "expected_top": "SEC-06"
+  },
+  {
+    "name": "Untrusted website certificate - supporting evidence",
+    "symptoms": [
+      "pro_9_a",
+      "pro_9_b"
+    ],
+    "expected_top": "SEC-06"
+  }
+]

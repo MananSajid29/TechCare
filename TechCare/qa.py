@@ -52,6 +52,18 @@ def validate_knowledge_base() -> list[str]:
             issues.append(f"{r['id']}: severity must be 1-5")
         if len(r.get("solutions", [])) < 3:
             issues.append(f"{r['id']}: provide at least 3 solutions")
+    for r in RULES:
+        for key, allowed in {"likelihood": {"Common", "Occasional", "Rare"}, "estimated_cost": {"Free", "Low", "Medium", "High"}, "data_loss_risk": {"None", "Low", "High"}}.items():
+            if r.get(key) not in allowed:
+                issues.append(f"{r['id']}: invalid {key}")
+        if not set(r.get('os', [])) <= {'Any', 'Windows', 'macOS', 'Linux'} or not r.get('os'):
+            issues.append(f"{r['id']}: invalid OS")
+        if not set(r.get('related_rules', [])) <= set(ids):
+            issues.append(f"{r['id']}: unknown related rule")
+        if 3 not in r['symptoms'].values() or any(w not in (1,2,3) for w in r['symptoms'].values()):
+            issues.append(f"{r['id']}: invalid defining weights")
+    if len({r['problem'].casefold() for r in RULES}) != len(RULES):
+        issues.append('Duplicate rule titles')
     prefixes: dict[str, set] = {}
     for r in RULES:
         prefixes.setdefault(r["category"], set()).add(r["id"].split("-")[0])

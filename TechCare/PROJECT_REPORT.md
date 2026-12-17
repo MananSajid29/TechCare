@@ -42,3 +42,28 @@ Expert review and calibration of rule weights using real feedback data, Urdu/Eng
 
 ## 11. Conclusion
 TechCare demonstrates how an expert system represents domain knowledge and uses an inference engine to provide explainable troubleshooting suggestions through a practical Python interface.
+
+## Version 3.0 upgrade
+
+See CHANGELOG.md for scope and limitations. On Windows, create a fresh virtual environment with `py -m venv .venv`, install with `.venv\Scripts\python -m pip install -r requirements.txt`, then launch with `.venv\Scripts\python -m streamlit run app.py`. Run tests with `.venv\Scripts\python run_tests.py`.
+
+Ran 86 tests in 0.161s
+
+OK (skipped=6)
+
+============================================================
+Tests run: 86 | failures: 0 | errors: 0 | skipped: 6 | 0.16s
+Knowledge-base validation: OK
+Scenario regression: 199/199 passed
+
+### Version 3.1 refinement
+The interface uses light-first native Streamlit settings and local CSS for glass panels, readable controls, responsive layouts and match rings. The unlisted-symptom workflow preserves additional observations as notes and offers known symptom suggestions without treating unconfirmed text as evidence. Verification: 80 of 86 tests passed, six GUI tests skipped because Streamlit is unavailable; all 199 regression scenarios passed. Visual browser verification remains outstanding.
+
+### Version 3.2 update
+235 symptoms, 139 rules, 18 categories and 217 regression cases. Full-label layout, cross-category symptom search and additional observations panel. Local tests: 80 passed, 6 Streamlit tests skipped; 217/217 regression scenarios passed. Browser rendering has not been verified.
+
+### Service assessment edition
+Install the updated requirements to enable ReportLab PDF export. The report screen and history offer PDF downloads; the report screen also offers print-ready HTML and existing TXT, JSON and CSV exports. PDF and new HTML defer troubleshooting when critical safety flags are present. Reports are preliminary assessments, not confirmed diagnoses. Validation: 90 tests discovered, 84 passed, six GUI tests skipped (Streamlit unavailable); 217/217 regression scenarios passed. Browser rendering remains unverified.
+
+## Customer report revision
+Human-readable reports prioritize possible causes and practical repair steps with official driver support resources. Exact driver detection is outside scope.

@@ -14,6 +14,8 @@ DISCLAIMER = ("TechCare is an educational prototype giving preliminary guidance.
               "liquid damage, a swollen battery or exposed wiring, and seek qualified service.")
 
 
+DETAIL_FIELDS = ['likelihood', 'os', 'tools_needed', 'prerequisites', 'estimated_cost', 'data_loss_risk', 'when_to_call_technician', 'prevention_tips', 'verification_step', 'related_rules', 'sources']
+
 def _header(entry: dict) -> dict:
     return {
         "created_at": entry.get("created_at") or datetime.now().isoformat(timespec="seconds"),
@@ -43,13 +45,22 @@ def build_text_report(entry: dict, max_results: int = 5) -> str:
         lines.append("No matching rule found. Select more symptoms or consult a technician.")
     for i, r in enumerate(results, 1):
         lines += ["", f"{i}. {r['problem']}  [{r['confidence']}% match - {r['level']}]",
-                  f"   Rule {r['rule_id']} | Priority {r['priority']} | Severity {r['severity']}/5 | "
+                  f"   Priority {r['priority']} | Severity {r['severity']}/5 | "
                   f"{r['difficulty']} | ~{r['minutes']} min", f"   {r['description']}", "   Evidence:"]
         lines += [f"     + {m}" for m in r["matched"]]
         if r.get("contradicted"):
             lines += [f"     x {m}" for m in r["contradicted"]]
         lines.append("   Recommended actions:")
-        lines += [f"     {n}. {s}" for n, s in enumerate(r["solutions"], 1)]
+        if urg.get("level") == "Critical":
+            lines.append("     Deferred until qualified service clears the safety hazard.")
+        else:
+            lines += [f"     {n}. {s}" for n, s in enumerate(r["solutions"], 1)]
+            for key in ("estimated_cost", "data_loss_risk", "verification_step", "when_to_call_technician"):
+                if r.get(key):
+                    lines.append(f"   {key.replace('_', ' ').capitalize()}: {r[key]}")
+            from support_resources import resources_for
+            for label, url in resources_for(r, h["os"]):
+                lines.append(f"   {label}: {url}")
         if r.get("warning"):
             lines.append(f"   WARNING: {r['warning']}")
     lines += ["", DISCLAIMER]
@@ -66,10 +77,10 @@ def build_csv_report(entry: dict) -> str:
     buf = io.StringIO()
     w = csv.writer(buf)
     w.writerow(["rank", "rule_id", "problem", "category", "match_percent", "level", "priority", "severity",
-                "difficulty", "minutes", "matched_symptoms"])
+                "difficulty", "minutes", "matched_symptoms"] + DETAIL_FIELDS)
     for i, r in enumerate(entry.get("results", []), 1):
         w.writerow([i, r["rule_id"], r["problem"], r.get("category", ""), r["confidence"], r["level"], r["priority"],
-                    r["severity"], r["difficulty"], r["minutes"], "; ".join(r["matched"])])
+                    r["severity"], r["difficulty"], r["minutes"], "; ".join(r["matched"])] + [r.get(key, "") for key in DETAIL_FIELDS])
     return buf.getvalue()
 
 
@@ -105,6 +116,7 @@ def build_html_report(entry: dict, max_results: int = 5) -> str:
                      f"<span class='tag'>{e(r['difficulty'])}</span><span class='tag'>~{r['minutes']} min</span>"
                      "<p><b>Evidence:</b> " + e(", ".join(r["matched"])) + "</p><ol>"
                      + "".join(f"<li>{e(s)}</li>" for s in r["solutions"]) + "</ol>"
+                     + "".join(f"<p><b>{e(key)}</b>: {e(str(r.get(key, '—')))}</p>" for key in DETAIL_FIELDS)
                      + (f"<div class='warn'>{e(r['warning'])}</div>" if r.get("warning") else "") + "</div>")
     parts.append(f"<p><small>{e(DISCLAIMER)}</small></p></body></html>")
     return "".join(parts)

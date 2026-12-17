@@ -76,3 +76,28 @@ priority, severity 1–5, difficulty, minutes; optional `excludes`, `devices`, `
 Educational prototype for preliminary guidance; it cannot inspect hardware and its knowledge base is not exhaustive.
 Do not open power supplies, batteries or monitors. Stop using a device with smoke, burning smell, liquid damage,
 a swollen battery or exposed wiring and seek qualified service. Back up important data before attempting repairs.
+
+## Version 3.0 upgrade
+
+See CHANGELOG.md for scope and limitations. On Windows, create a fresh virtual environment with `py -m venv .venv`, install with `.venv\Scripts\python -m pip install -r requirements.txt`, then launch with `.venv\Scripts\python -m streamlit run app.py`. Run tests with `.venv\Scripts\python run_tests.py`.
+
+Ran 86 tests in 0.161s
+
+OK (skipped=6)
+
+============================================================
+Tests run: 86 | failures: 0 | errors: 0 | skipped: 6 | 0.16s
+Knowledge-base validation: OK
+Scenario regression: 199/199 passed
+
+### Unlisted symptoms and appearance (v3.1)
+The default interface is light glass. Change appearance in sidebar Settings. In the Symptoms step, choose **Other / Not listed** to record a symptom that is not in the knowledge base. Confirm any relevant suggestions to include them in rule scoring. Unlisted text is retained in report notes but is not scored directly. A report can be generated with only unlisted symptoms; it will not invent a matching diagnosis.
+
+### Version 3.2 update
+235 symptoms, 139 rules, 18 categories and 217 regression cases. Full-label layout, cross-category symptom search and additional observations panel. Local tests: 80 passed, 6 Streamlit tests skipped; 217/217 regression scenarios passed. Browser rendering has not been verified.
+
+### Service assessment edition
+Install the updated requirements to enable ReportLab PDF export. The report screen and history offer PDF downloads; the report screen also offers print-ready HTML and existing TXT, JSON and CSV exports. PDF and new HTML defer troubleshooting when critical safety flags are present. Reports are preliminary assessments, not confirmed diagnoses. Validation: 90 tests discovered, 84 passed, six GUI tests skipped (Streamlit unavailable); 217/217 regression scenarios passed. Browser rendering remains unverified.
+
+## Customer-focused reports
+PDF, HTML and text reports emphasize possible causes, recommended actions and official OS-specific support links. JSON and CSV remain technical exports. Links are curated support destinations, not automatically detected driver packages.
